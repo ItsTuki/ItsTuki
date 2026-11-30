@@ -16,9 +16,6 @@
 
 </div>
 
-> [!WARNING]
-> 🛠️ **El correo @itstuki.cl está en mantenimiento.** Estoy migrando el servidor de correo desde mi casa a una **VPS** para que sea más estable. Mientras dure el cambio, `tuki@itstuki.cl`, el [webmail](https://webmail.itstuki.cl) y los correos de [TukiBonk](https://poke.itstuki.cl) pueden no funcionar. Si necesitas algo, escríbeme por aquí en GitHub.
-
 ## 👋 Sobre mí
 
 Soy **Anibal**, aunque en internet me conocen como **Tuki**. Estudio **Ingeniería en Informática** y me gusta construir cosas que funcionen de punta a punta: desde la API y la base de datos hasta el servidor donde corren.
